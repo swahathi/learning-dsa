@@ -17,7 +17,7 @@ void insertNode(listPointer *first,listPointer x,listPointer node);
 void printList(listPointer first);
 void deleteNode(listPointer *first,listPointer trail,listPointer x);
 
-void addToList(listPointer *first,listPointer x){
+void addToList(listPointer *first,listPointer x){//end of list connection
     listPointer temp;//pointer created
     MALLOC(temp,sizepof(*temp));//temp becomes node
     temp->link=NULL;//temp does not have any connection
@@ -57,7 +57,7 @@ void addToList(listPointer *first,listPointer x){
             temp->link=NULL;
             *first=temp;
         }}
-    void deleteNode(listPointer *first,listPointer trail,listPointer x){
+    void deleteNode(listPointer *first,listPointer trail,listPointer x){//deleting x
         if(trail){//trail not alone
             trail->link=x->link;
         }
@@ -82,3 +82,4 @@ void addToList(listPointer *first,listPointer x){
 
 
     }
+
