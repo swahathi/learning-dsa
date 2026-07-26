@@ -20,3 +20,6 @@ class Solution {
         return (int)rev;
     }
 }
+/*Time  Complexity is O(1) since each digit takes one while loop execution,
+ and the number can atleast take -2^31 and +2^31 values which takes atmost 10 digits 
+ and it has a fixed upper bound limit*/
