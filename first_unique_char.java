@@ -13,3 +13,7 @@ class Solution {
         return -1;
     }
 }
+// I learned that in the first logic code I wrote with O(n^2) time complexity,
+// I can use two loops with iteration starting from beginning but use i != j.
+// In the second frequency version, I understood that it can be saved as ASCII format
+// and checked differently.
