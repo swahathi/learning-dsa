@@ -16,3 +16,4 @@ class Solution {
         return Math.abs(esum-dsum);
     }
 }
+//i forgot abou the Math. for the format for absolute difference
