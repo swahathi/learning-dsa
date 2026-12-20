@@ -12,3 +12,5 @@ class Solution {
         return result;
     }
 }
+//I struggled with returning the result and i moved on to save it as a seprate variable string to 
+// return and i also confused the comparing format fro strings with numeric comparison
